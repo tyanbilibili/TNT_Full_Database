@@ -1,0 +1,2 @@
+# TNT_Full_Database
+AI收集的时代少年团的信息，主要用于本人其他TNT相关项目的开发，如有错误请在issue里指正！
