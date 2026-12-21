@@ -23,6 +23,18 @@
     return out;
   }
 
+  /* ---------- 全站：导航自动滚到当前项 ---------- */
+  function centerActiveNav() {
+    const nav = document.querySelector('.nav');
+    const active = nav && nav.querySelector('a.active');
+    if (!nav || !active) return;
+    const navRect = nav.getBoundingClientRect();
+    const aRect = active.getBoundingClientRect();
+    if (aRect.left < navRect.left + 4 || aRect.right > navRect.right - 4) {
+      nav.scrollLeft += (aRect.left - navRect.left) - (navRect.width - aRect.width) / 2;
+    }
+  }
+
   /* ---------- 全站：回到顶部 ---------- */
   const toTop = document.getElementById('to-top');
   if (toTop) {
@@ -133,7 +145,7 @@
         '<article class="card member-card" data-id="' + m.id + '" style="--c:' + m.color + '">' +
         '<div class="colorbar"></div>' +
         '<div class="m-top"><div class="avatar" style="--c:' + m.color + '">' + esc(m.name.slice(0, 1)) + '</div>' +
-        '<div><h3>' + esc(m.name) + '</h3><div class="en">' + esc(m.en) + ' · ' + esc(m.birth) + '</div></div></div>' +
+        '<div><h3>' + esc(m.name) + '</h3><div class="en"><span class="en-name">' + esc(m.en) + '</span><span class="sep"> · </span><span class="birth">' + esc(m.birth) + '</span></div></div></div>' +
         '<div class="role">' + esc(m.role) + '</div>' +
         '<p>' + esc(m.bio) + '</p>' +
         '<div class="facts">' + (m.tags || []).slice(0, 4).map(t => '<span class="chip">' + esc(t) + '</span>').join('') + '</div>' +
@@ -241,7 +253,7 @@
 
   /* ---------- 作品页 ---------- */
   function tableHTML(cols, rows) {
-    return '<div class="table-wrap"><table class="data"><thead><tr>' + cols.map(c => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
+    return '<div class="scroll-hint">← 左右滑动查看完整表格 →</div><div class="table-wrap"><table class="data"><thead><tr>' + cols.map(c => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
       rows.map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
   }
   async function initWorks() {
@@ -320,6 +332,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    centerActiveNav();
     initMembers();
     initTimeline();
     initEvents();
