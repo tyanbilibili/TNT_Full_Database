@@ -17,14 +17,14 @@ MEMBER_COLOR = {'马嘉祺': '#7c5cff', '丁程鑫': '#c8961e', '宋亚轩': '#3
 
 MEMBER_INFO = {
     '马嘉祺': dict(name='马嘉祺', en='Ma Jiaqi', birth='2002-12-12', birthplace='河南郑州', height='约179cm',
-                 education='中央戏剧学院2022级话剧影视表演本科班', role='队长 / C位 / 主唱', fan_name='小气球',
+                 education='中央戏剧学院2022级话剧影视表演本科班（2026年毕业）', role='队长 / C位 / 主唱', fan_name='小气球',
                  color_name='月白星紫', rank='1（C位）',
                  bio='从郑州童星（《快乐星球5》《相爱相亲》）到TF家族、台风少年团，再到《台风少年蜕变之战》C位成团；在团体音乐之外持续走“流行音乐 + 戏剧表演”双线：中戏话剧、音乐剧《战争与和平》、个人EP与《歌手2025》。',
                  tags=['队长', 'C位', '主唱', '演员', '中戏', '歌手2025'],
                  highlights=['2013 公益微电影《触摸阳光》饰平安；2015《快乐星球5》饰带小帅', '2017 以TF家族练习生身份公开；《第二人生》简亓、《相爱相亲》卢晓光',
                              '2019 成团夜第1名（C位）并任队长；11月23日出道', '2021 首登央视春晚；高考未达线后道歉；2022年再考入中戏',
                              '2023 EP《所以开始既定重启的星期一》；第37届华鼎奖华语最具潜力歌手', '2025 《歌手2025》揭榜成功、第六期淘汰；《写你》《奇迹航线》',
-                             '2026 单曲《唯我论者的独白》《不退！》、EP《心室》、《我们生活在南京》饰白杨'],
+                             '2026 中戏毕业；单曲《唯我论者的独白》《不退！》、EP《心室》；星光大赏年度大势歌手；12月31日《我们生活在南京》优酷/Netflix同步首播'],
                  tip='视觉锚点：椭圆脸、下颌柔和收窄、直眉、眼形偏长而聚焦、鼻梁线干净、唇形偏薄；禁用童年剧照作成年参考。'),
     '丁程鑫': dict(name='丁程鑫', en='Ding Chengxin', birth='2002-02-24', birthplace='四川资阳安岳（成长于重庆）', height='约180cm',
                  education='北京电影学院2021级表演实验班（2025年毕业）', role='主舞 / 门面 / 主持', fan_name='比邻星',
@@ -34,18 +34,18 @@ MEMBER_INFO = {
                  highlights=['2013-11-15 《TF少年GO》第一季亮相', '2018-10-07 台风少年团队长出道；2019 成团第2名',
                              '2020 《演员请就位2》最受观众喜爱演员/微博最受关注演员', '2021 北电表演专业第52名、高考404分；加入快乐家族',
                              '2022 冬奥开幕式短片《倒计时：立春》、闭幕式志愿者；《海的尽头是草原》', '2023 《这！就是街舞6》明星队长',
-                             '2025 《刺杀小说家2》饰行者；中国电影大数据年度新人；北电毕业；落户公示', '2026 录制手伤；上海站 anti 举牌事件；《开始推理吧4》'],
+                             '2025 《刺杀小说家2》饰行者；中国电影大数据年度新人；北电毕业；落户公示', '2026 录制手伤；上海站 anti 举牌；《开始推理吧4》；EP《代号：329》双先行曲《人质宝贝》《99%》；星光大赏年度最具人气节目组合'],
                  tip='视觉锚点：窄长椭圆脸、利落下颌、直眉聚焦眼、挺直鼻梁、舞蹈体态；舞台浓妆与素颜差异大。'),
     '宋亚轩': dict(name='宋亚轩', en='Song Yaxuan', birth='2004-03-04', birthplace='山东滨州博兴', height='183cm',
-                 education='中央戏剧学院2022级话剧影视表演本科班', role='主唱', fan_name='小海螺',
+                 education='中央戏剧学院2022级话剧影视表演本科班（2026年毕业）', role='主唱', fan_name='小海螺',
                  color_name='浅空天胧', rank='3',
-                 bio='12岁在《音乐大师课第二季》以《夜空中最亮的星》被记住，2016年加入TF家族；时代少年团主唱，连续多季常驻《王牌对王牌》，2022年考入中戏表演班，出演话剧《万水朝东》与《声生不息·家年华》《现在就出发》等。',
+                 bio='12岁在《音乐大师课第二季》以《夜空中最亮的星》被记住，2016年加入TF家族；时代少年团主唱，连续多季常驻《王牌对王牌》，2022年考入中戏表演班（2026年毕业），出演话剧《万水朝东》与《声生不息·家年华》《现在就出发》等。',
                  tags=['主唱', '王牌', '中戏', '综艺', '演员'],
                  highlights=['2015 “STAR·中国”才艺大赛星空奖（奖金10万元捐赠）', '2016 《音乐大师课2》；11月1日加入TF家族',
                              '2018 《念念》小林说；随台风少年团出道', '2019 成团第3名', '2021 《王牌对王牌6》“王牌少年”；《萌探探探案》',
                              '2022 中戏表演专业第11名；《三个少年》《王牌7》', '2023 《5:23PM》；《声生不息·家年华》年度潜力新人',
                              '2024 《失恋循环》；《这是我的岛》《现在就出发2》；与刘耀文车辆被追尾', '2025 《spr.》；《王牌9》',
-                             '2026 《无趣生活指南》《伤不起》《一半一半》；5月粉丝坠亡事件后发文悼念'],
+                             '2026 中戏毕业；《无趣生活指南》《伤不起》《一半一半》；星光大赏年度节目瞩目之星；12月29日官宣回归《王牌10》'],
                  tip='视觉锚点：柔和偏窄椭圆脸、眉眼间距舒展、圆润杏眼、鼻梁顺直、唇形略饱满、蓬松层次发；避免儿童化。'),
     '刘耀文': dict(name='刘耀文', en='Liu Yaowen', birth='2005-09-23', birthplace='重庆', height='约183cm',
                  education='北京电影学院（据公开资料为国际班）', role='Rap / 舞蹈 / 门面（团内最小）', fan_name='满月',
@@ -86,7 +86,7 @@ MEMBER_INFO = {
                  highlights=['2015 加入TF家族成都分部', '2016 《和喵星人的21天》贺峻秀', '2018 《凉生》少年姜凉生；《破》',
                              '2019 成团第7名', '2021 首登央视春晚；主持京东618沸腾之夜', '2022 中传播音全国第7、高考483分；主持大学生电影节青春之夜',
                              '2023 《Eyes For You》；电影频道实习主播；《令人心动的offer5》', '2024 《缘故》《Silence》；中传70周年晚会主持',
-                             '2025 《一路繁花》；中传推免复试83.58；星光大赏后台庞铮事件', '2026 导播切错镜头事件；北京市优秀毕业生/中传优秀毕业生；毕业保研；《奇迹》'],
+                             '2025 《一路繁花》；中传推免复试83.58；星光大赏后台庞铮事件', '2026 导播切错镜头事件；北京市优秀毕业生/中传优秀毕业生；毕业保研；《奇迹》；星光大赏年度节目闪耀之星'],
                  tip='视觉锚点：小窄椭圆脸、柔和眉眼、清亮眼神、顺直鼻梁、略饱满唇形；正式主持与综艺造型差异大。'),
 }
 
@@ -296,7 +296,6 @@ EXTRA_EVENTS = [
     ('2026-11-23', '团体单曲《宿命之外》发行；七周年直播', '全员', '作品'),
     ('2026-12-12', '刘耀文参加《宇宙闪烁请注意第二季》播出', '刘耀文', '演出'),
     ('2026-12-19', '张真源参加《旷野地图加载中》播出', '张真源', '演出'),
-    ('2026-12-20', '丁程鑫、贺峻霖出席2026腾讯视频星光大赏', '丁程鑫/贺峻霖', '演出'),
 ]
 
 CAT_RULES = [
@@ -352,8 +351,10 @@ def build_works():
         ('马嘉祺', '2025-12-19', '奇迹航线', 'OST', '电视剧《奇迹》插曲/片尾曲'), ('马嘉祺', '2026-04', '一千一万朵', 'OST', '《月鳞绮纪》花誓曲（日期待核）'),
         ('马嘉祺', '2026-07-27', '唯我论者的独白', '单曲', ''), ('马嘉祺', '2026-07-28', '不退！', 'OST', '动画电影《大唐妖探》主题曲'),
         ('马嘉祺', '2026-09-07', '心室', 'EP', '第二张个人EP'), ('马嘉祺', '2026-11-09', '致年少的自己', '单曲', ''),
+        ('马嘉祺', '2026-12', 'One Last Run', 'OST', '电视剧《我们生活在南京》主题曲'),
         ('丁程鑫', '2023-02-24', '一起跳舞吧', '单曲', '首支个人单曲'), ('丁程鑫', '2024-02-29', 'Monster', '单曲', ''),
-        ('丁程鑫', '2025-02', '新伤', '单曲', '生日单曲'), ('丁程鑫', '2026-11-30', '人质宝贝', '单曲', '平台条目（待核）'),
+        ('丁程鑫', '2025-02', '新伤', '单曲', '生日单曲'), ('丁程鑫', '2026-11-30', '人质宝贝', '单曲', '首张个人EP《代号：329》第一首先行曲；12月7日白金单曲认证'),
+        ('丁程鑫', '2026-12-28', '99%', '单曲', '首张个人EP《代号：329》第二首先行曲'),
         ('宋亚轩', '2023-03-04', '5:23PM', '单曲', '首支个人原创单曲'), ('宋亚轩', '2024-03-25', '失恋循环', '单曲', ''),
         ('宋亚轩', '2024-12', '体贴', '单曲', '平台标注12-2/12-21（待核）'), ('宋亚轩', '2025-03-03', 'spr.', '单曲', ''),
         ('宋亚轩', '2026-03-09', '无趣生活指南', '单曲', ''), ('宋亚轩', '2026-07-04', '伤不起', '单曲', '翻唱/改编（以平台为准）'),
@@ -390,6 +391,19 @@ def build_works():
 
 
 # ---------- HTML templates ----------
+ICON_SEARCH = '<svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
+ICON_QUICK = {
+    'timeline': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M8 14h4M8 18h8"/></svg>',
+    'members': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+    'works': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+    'events': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>',
+    'library': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+    'search': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
+}
+THEME_BOOT = '<script>(function(){try{var t=localStorage.getItem("tnt-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>'
+
+
 def nav_html(prefix, active):
     items = [('index.html', '首页', 'home'), ('members.html', '成员', 'members'), ('timeline.html', '年表', 'timeline'),
              ('works.html', '作品与演出', 'works'), ('events.html', '事件', 'events'), ('library.html', '资料库', 'library')]
@@ -397,26 +411,31 @@ def nav_html(prefix, active):
     return ('<header class="site-header"><div class="container header-inner">'
             '<a class="logo" href="%sindex.html"><span class="mark">TNT</span><span>时代少年团资料库</span></a>'
             '<nav class="nav">%s</nav>'
-            '<form class="top-search" action="%sindex.html" method="get"><input type="text" name="q" placeholder="搜索资料库…" aria-label="搜索"><button type="submit">搜</button></form>'
-            '</div></header>') % (prefix, lis, prefix)
+            '<div class="header-tools">'
+            '<form class="top-search" action="%sindex.html" method="get"><input type="text" name="q" placeholder="搜索资料库…" aria-label="搜索"><button type="submit" aria-label="搜索">%s</button></form>'
+            '<button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换暗夜模式">%s</button>'
+            '</div></div></header>') % (prefix, lis, prefix, ICON_SEARCH, ICON_MOON)
 
 
 def footer_html(prefix):
     return ('<footer class="site-footer"><div class="container">'
-            '<div>时代少年团全球资料库 · 资料截点 2026-12-20 · 仅供学习研究</div>'
-            '<div>静态站点 · GitHub Pages 友好 · <a href="%slibrary.html">资料库</a> · <a href="%sindex.html">首页</a></div>'
+            '<div>时代少年团全球资料库 · 资料截点 2026-12-31 · 仅供学习研究</div>'
+            '<div>纯静态站点 · 支持浅色/暗夜模式 · 按 <kbd style="background:rgba(255,255,255,.12);padding:1px 6px;border-radius:4px;font-size:11px">/</kbd> 快捷搜索 · <a href="%slibrary.html">资料库</a> · <a href="%sindex.html">首页</a></div>'
             '</div></footer>') % (prefix, prefix)
 
 
-def page_html(title, desc, prefix, active, body, extra_script=''):
+def page_html(title, desc, prefix, active, body, extra_script='', reading_bar=False):
+    bar = '<div class="read-progress" id="read-progress"></div>' if reading_bar else ''
     return ('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             '<title>%s · 时代少年团资料库</title>'
             '<meta name="description" content="%s">'
             '<link rel="icon" href="data:image/svg+xml,%%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%%3E%%3Crect width=\'100\' height=\'100\' rx=\'22\' fill=\'%%23111318\'/%%3E%%3Ctext x=\'50\' y=\'66\' font-size=\'44\' text-anchor=\'middle\' fill=\'%%23ffd21f\' font-family=\'Arial\' font-weight=\'bold\'%%3ETNT%%3C/text%%3E%%3C/svg%%3E">'
-            '<link rel="stylesheet" href="%sassets/style.css">'
-            '</head><body>%s<main%s>%s</main>%s<button class="to-top" id="to-top" aria-label="回到顶部">↑</button>'
-            '<script src="%sassets/app.js"></script>%s</body></html>') % (html.escape(title), html.escape(desc), prefix, nav_html(prefix, active), ' class="has-hero"' if active == 'home' else '', body, footer_html(prefix), prefix, extra_script)
+            '%s<link rel="stylesheet" href="%sassets/style.css">'
+            '</head><body>%s%s<main%s>%s</main>%s<button class="to-top" id="to-top" aria-label="回到顶部">↑</button>'
+            '<script src="%sassets/app.js"></script>%s</body></html>') % (
+                html.escape(title), html.escape(desc), THEME_BOOT, prefix, bar, nav_html(prefix, active),
+                ' class="has-hero"' if active == 'home' else '', body, footer_html(prefix), prefix, extra_script)
 
 
 def member_card_html(m, prefix=''):
@@ -456,14 +475,14 @@ def main():
                 '<aside class="doc-side"><a class="back" href="../library.html">← 资料库目录</a>'
                 '<h4>本页目录</h4>%s</aside>'
                 '<article class="doc-main"><span class="doc-badge">%s · %s</span>'
-                '<h1>%s</h1><p class="doc-foot">%s 字符 · 约 %s 汉字 · 来源：公开资料整理 · 资料截点 2026-12-20</p>'
+                '<h1>%s</h1><p class="doc-foot">%s 字符 · 约 %s 汉字 · 来源：公开资料整理 · 资料截点 2026-12-31</p>'
                 '<details class="toc-mobile"><summary>本页目录 · 点击展开</summary><div class="toc-list">%s</div></details>'
                 '%s'
                 '<div class="doc-nav">%s<span></span>%s</div>'
                 '<p class="doc-foot">发现错误？以官方公告与原始报道为准；传闻/造谣条目已在文中标注。</p>'
                 '</article></div></div>') % (toc or '<a href="#top">回到顶部</a>', html.escape(d['num']), html.escape(d['group']),
                                               html.escape(d['title']), f"{d['chars']:,}", f"{d['cjk']:,}", toc or '<a href="#top">回到顶部</a>', body_html, prev_html, next_html)
-        page = page_html(d['title'], d['desc'], '../', '', body)
+        page = page_html(d['title'], d['desc'], '../', '', body, reading_bar=True)
         (DOCS / 'pages' / (d['slug'] + '.html')).write_text(page, encoding='utf-8')
 
     with open(DOCS / 'data' / 'search-index.json', 'w', encoding='utf-8') as f:
@@ -497,15 +516,17 @@ def main():
 
     # ---- index.html ----
     latest = [x for x in timeline if x['date'].startswith('2026')][-14:][::-1]
-    latest_html = ''.join('<div class="tl-item"><div class="tl-date">%s <span class="chip %s">%s</span></div><div class="tl-body"><div class="ev">%s</div><div class="actors">%s</div></div></div>'
-                          % (html.escape(x['date']), 'red' if x['cat'] == '事件' else ('yellow' if x['cat'] == '演出' else ('blue' if x['cat'] == '作品' else '')), html.escape(x['cat']), html.escape(x['event']), html.escape(x['actors'])) for x in latest)
+    latest_html = ''.join('<div class="tl-item%s"><div class="tl-date">%s <span class="chip %s">%s</span></div><div class="tl-body"><div class="ev">%s</div><div class="actors">%s</div></div></div>'
+                          % (' cat-event' if x['cat'] == '事件' else (' cat-work' if x['cat'] == '作品' else (' cat-award' if x['cat'] == '奖项' else '')),
+                             html.escape(x['date']), 'red' if x['cat'] == '事件' else ('yellow' if x['cat'] == '演出' else ('blue' if x['cat'] == '作品' else ('green' if x['cat'] == '奖项' else ''))),
+                             html.escape(x['cat']), html.escape(x['event']), html.escape(x['actors'])) for x in latest)
     feats = [d for d in docs if d['num'] in ('01', '07', '18', '22', '13') or d['slug'].startswith('member-')][:12]
     feat_html = ''.join('<a class="book" href="pages/%s.html"><div class="num">%s</div><div><h3>%s</h3><p>%s</p><div class="meta">%s 字符</div></div></a>' % (d['slug'], html.escape(d['num'] if not d['slug'].startswith('member-') else '08'), html.escape(d['title']), html.escape(d['desc']), f"{d['chars']:,}") for d in feats)
     hero = f'''
 <section class="hero"><div class="container">
-<span class="kicker">资料截点 2026-12-20 · 持续扩充中</span>
+<span class="kicker"><span class="kicker-dot"></span>资料截点 2026-12-31 · 持续更新</span>
 <h1>时代少年团 <span>全球速查资料库</span></h1>
-<p class="lead">从 TF 家族练习生、台风少年团到时代少年团 2026 年 12 月：七位成员、四张专辑、全部巡演、综艺影视、代言荣誉与 35+ 起公共事件。搜一个关键词，直达资料库里的那一段。</p>
+<p class="lead">从 TF 家族练习生、台风少年团到时代少年团 2026 年底：七位成员、四张专辑、全部巡演、综艺影视、代言荣誉与 35+ 起公共事件。搜一个关键词，直达资料库里的那一段。</p>
 <div class="stat-row">
   <div class="stat"><b>{len(docs)}</b><small>资料文件</small></div>
   <div class="stat"><b>{total_chars/10000:.1f}万</b><small>字符总量</small></div>
@@ -514,23 +535,28 @@ def main():
   <div class="stat"><b>{len(timeline)}</b><small>时间线事件</small></div>
   <div class="stat"><b>{len(controversies)}</b><small>争议与事件</small></div>
 </div>
-<div class="hero-search"><input id="hero-search-input" type="text" placeholder="搜索：演唱会、安检、F1、高考、马嘉祺、乌托邦、加冠、王牌…" autocomplete="off" aria-label="搜索资料库"><button id="hero-search-btn" type="button">全网搜索</button></div>
-<div class="search-hint">示例：<a href="index.html?q=上海演唱会" style="color:#ffe88a">上海演唱会</a> · <a href="index.html?q=刘耀文" style="color:#ffe88a">刘耀文</a> · <a href="index.html?q=MV女主" style="color:#ffe88a">MV女主</a> · <a href="index.html?q=重庆冲突" style="color:#ffe88a">重庆冲突</a> · <a href="index.html?q=全专辑" style="color:#ffe88a">专辑</a></div>
+<div class="hero-search">{ICON_SEARCH}<input id="hero-search-input" type="text" placeholder="搜索：演唱会、安检、F1、我们生活在南京、马嘉祺、乌托邦、加冠…" autocomplete="off" aria-label="搜索资料库"><span class="kbd-hint">/</span><button id="hero-search-btn" type="button">全站搜索</button></div>
+<div class="search-hint"><span>热门速查：</span><a href="index.html?q=上海演唱会">上海演唱会</a><a href="index.html?q=我们生活在南京">我们生活在南京</a><a href="index.html?q=刘耀文">刘耀文</a><a href="index.html?q=MV女主">MV女主</a><a href="index.html?q=重庆冲突">重庆冲突</a><a href="index.html?q=加冠">加冠</a></div>
 <div class="search-results" id="search-results"></div>
 </div></section>'''
-    quick = '''
+    quick = f'''
 <section class="block"><div class="container"><div class="block-head"><div><h2>快速入口</h2><p>按你最想问的问题类型进入</p></div></div>
 <div class="grid cols-3">
-  <a class="card quick-card" href="timeline.html"><div class="quick-icon">年</div><div><b>时间线 · 哪年哪月发生了什么</b><span>2013—2026 逐月大事记，按年份/人物/类别筛选</span></div></a>
-  <a class="card quick-card" href="members.html"><div class="quick-icon">人</div><div><b>七位成员速查</b><span>出生、院校、定位、粉丝名、应援色、关键节点</span></div></a>
-  <a class="card quick-card" href="works.html"><div class="quick-icon">作</div><div><b>作品与演出</b><span>四张专辑、团体单曲、个人作品、演唱会、奖项、代言</span></div></a>
-  <a class="card quick-card" href="events.html"><div class="quick-icon">事</div><div><b>争议与公共事件</b><span>35+ 起事件：起因、回应、结果、是否辟谣</span></div></a>
-  <a class="card quick-card" href="library.html"><div class="quick-icon">库</div><div><b>全部资料文件</b><span>00—27 号文件：编年史、专题、FAQ、来源、原始文献</span></div></a>
-  <a class="card quick-card" href="index.html?q=演唱会"><div class="quick-icon">搜</div><div><b>关键词直达</b><span>输入任意关键词，搜索全部文档的段落</span></div></a>
+  <a class="card quick-card" href="timeline.html"><div class="quick-icon">{ICON_QUICK["timeline"]}</div><div><b>时间线 · 哪年哪月发生了什么</b><span>2011—2026 逐月大事记，按年份 / 人物 / 类别筛选</span></div></a>
+  <a class="card quick-card" href="members.html"><div class="quick-icon">{ICON_QUICK["members"]}</div><div><b>七位成员速查</b><span>出生、院校、定位、粉丝名、应援色、关键节点</span></div></a>
+  <a class="card quick-card" href="works.html"><div class="quick-icon">{ICON_QUICK["works"]}</div><div><b>作品与演出</b><span>四张专辑、团体单曲、个人作品、演唱会、奖项、代言</span></div></a>
+  <a class="card quick-card" href="events.html"><div class="quick-icon">{ICON_QUICK["events"]}</div><div><b>争议与公共事件</b><span>35+ 起事件：起因、回应、结果、是否辟谣</span></div></a>
+  <a class="card quick-card" href="library.html"><div class="quick-icon">{ICON_QUICK["library"]}</div><div><b>全部资料文件</b><span>00—27 号文件：编年史、专题、FAQ、来源、原始文献</span></div></a>
+  <a class="card quick-card" href="index.html?q=演唱会"><div class="quick-icon">{ICON_QUICK["search"]}</div><div><b>关键词直达</b><span>输入任意关键词，秒级检索全库 985 个段落</span></div></a>
 </div></div></section>'''
-    members_sec = '<section class="block"><div class="container"><div class="block-head"><div><h2>七位成员</h2><p>点击卡片看速查档案，或进入完整成员档案</p></div><a class="btn ghost" href="members.html">全部成员 →</a></div><div class="grid cols-4">%s</div></div></section>' % ''.join(member_card_html(m) for m in members)
-    latest_sec = '<section class="block"><div class="container"><div class="block-head"><div><h2>2026 最新事件</h2><p>最近的演出、作品、事件与回应</p></div><a class="btn ghost" href="timeline.html?year=2026">完整年表 →</a></div><div class="timeline" style="padding-left:20px">%s</div></div></section>' % latest_html
-    feat_sec = '<section class="block"><div class="container"><div class="block-head"><div><h2>精选文件</h2><p>第一次来？从这些开始</p></div><a class="btn ghost" href="library.html">全部 %d 个文件 →</a></div><div class="bookshelf">%s</div></div></section>' % (len(docs), feat_html)
+    more_member_card = ('<a class="card member-card-more" href="pages/doc-09.html">'
+                        '<div><span class="chip dark">TEAM · 21组关系</span>'
+                        '<h3>全员关系与对比</h3>'
+                        '<p>查看 21 对成员组合、合作舞台、团魂名场面与七人基础数据总表。</p></div>'
+                        '<span class="more-cta">进入成员关系档案 →</span></a>')
+    members_sec = '<section class="block"><div class="container"><div class="block-head"><div><h2>七位成员</h2><p>点击卡片看速查档案，或进入完整成员档案</p></div><a class="btn ghost" href="members.html">全部成员 →</a></div><div class="grid cols-4">%s%s</div></div></section>' % (''.join(member_card_html(m) for m in members), more_member_card)
+    latest_sec = '<section class="block"><div class="container"><div class="block-head"><div><h2>2026 最新事件</h2><p>最近的演出、作品、事件与回应</p></div><a class="btn ghost" href="timeline.html?year=2026">完整年表 →</a></div><div class="timeline" style="padding-left:22px">%s</div></div></section>' % latest_html
+    feat_sec = '<section class="block"><div class="container"><div class="block-head"><div><h2>精选文件</h2><p>第一次来？从这些核心档案开始</p></div><a class="btn ghost" href="library.html">全部 %d 个文件 →</a></div><div class="bookshelf">%s</div></div></section>' % (len(docs), feat_html)
     disclaimer = '<section class="block"><div class="container"><div class="callout"><b>资料口径：</b>事实以官方公告、政府通报、平台目录与主流媒体为准；争议事件区分“事实 / 报道 / 传闻（已辟谣）”，不推测私生活，不把角色当本人。发现错误请以原始来源为准。</div></div></section>'
     index_body = hero + quick + members_sec + latest_sec + feat_sec + disclaimer
     (DOCS / 'index.html').write_text(page_html('首页', '时代少年团全球速查资料库：成员、年表、作品、演唱会、争议事件与资料来源', './', 'home', index_body), encoding='utf-8')
@@ -541,9 +567,11 @@ def main():
                           html.escape(m['education']), html.escape(m['role']), html.escape(m['fan_name']), html.escape(m['color_name']),
                           html.escape(m['rank'])) for m in members)
     members_body = f'''
-<section class="container page-section"><div class="block-head"><div><span class="kicker" style="background:#111;color:#ffd21f;padding:4px 10px;border-radius:999px;font-size:12px">MEMBERS</span><h2 style="font-size:30px;margin:10px 0 4px">七位成员速查</h2><p style="margin:0;color:#5d6675">点击卡片查看完整速查档案（含关键节点与观演提示）</p></div></div>
+<section class="container page-section">
+<div class="page-banner"><span class="kicker-pill">MEMBERS · 7 人完整档案</span><h1>七位成员速查</h1><p>点击任意成员卡片查看速查档案（含关键节点、视觉锚点与时间线入口）</p></div>
 <div class="grid cols-4" id="members-grid"><div class="notice">正在加载成员数据…（如无法加载，请直接查看下方表格）</div></div>
-<h2 style="margin:34px 0 12px;font-size:20px">成员基础数据表</h2>
+<div class="block-head" style="margin-top:34px"><div><h2>成员基础数据表</h2><p>出生、院校、定位、粉丝名与成团名次一览</p></div></div>
+<div class="scroll-hint">← 左右滑动查看完整表格 →</div>
 <div class="table-wrap"><table class="data"><thead><tr><th>成员</th><th>生日</th><th>出生地</th><th>身高</th><th>院校</th><th>队内定位</th><th>粉丝名</th><th>应援色</th><th>成团名次</th></tr></thead><tbody>{tbl_rows}</tbody></table></div>
 <div class="callout" style="margin-top:18px"><b>阅读提示：</b>“队内定位”为媒体与粉丝常用说法，不是合同意义上的分工；身高/应援色等公开资料不同来源略有差异。每位成员的完整档案（生平、作品、荣誉、事件、生图提示词）在 <a href="library.html">资料库 → 08 成员档案</a>。</div>
 </section>
@@ -553,35 +581,33 @@ def main():
     # ---- timeline.html ----
     tl_body = '''
 <section class="container page-section">
-<div class="block-head"><div><span class="kicker" style="background:#111;color:#ffd21f;padding:4px 10px;border-radius:999px;font-size:12px">TIMELINE</span><h2 style="font-size:30px;margin:10px 0 4px">时间线 · 年表速查</h2><p style="margin:0;color:#5d6675">2011—2026 团体与成员大事；可按年份、人物、类别与关键词筛选</p></div></div>
-<div class="filters"><input type="text" id="timeline-q" placeholder="搜索事件，如：演唱会 / 专辑 / 高考 / 代言"><select id="cat-filters" aria-label="类别"></select><select id="actor-select" aria-label="人物"></select><span class="count" id="timeline-count"></span></div>
+<div class="page-banner"><span class="kicker-pill">TIMELINE · 2011—2026</span><h1>时间线 · 年表速查</h1><p>从 TF 家族练习生到 2026-12-31 团体与成员大事；可按年份、人物、类别与关键词筛选</p></div>
+<div class="filters"><input type="text" id="timeline-q" placeholder="搜索事件，如：演唱会 / 专辑 / 高考 / 代言 / 我们生活在南京"><select id="cat-filters" aria-label="类别"></select><select id="actor-select" aria-label="人物"></select><span class="count" id="timeline-count"></span></div>
 <div class="year-jump" id="year-jump"></div>
 <div id="timeline-root"><div class="notice">正在加载时间线…</div></div>
-<div class="callout" style="margin-top:18px"><b>说明：</b>本页为速查版（约 %d 条）；逐月完整版见 <a href="pages/doc-14.html">14_逐月大事记</a>，带考据的编年史见 <a href="pages/doc-01.html">01_编年史</a>。传闻/造谣类事件在事件档案中标注状态。</div>
+<div class="callout" style="margin-top:18px"><b>说明：</b>本页为速查版（共 %d 条）；逐月完整版见 <a href="pages/doc-14.html">14_逐月大事记</a>，带考据的编年史见 <a href="pages/doc-01.html">01_编年史</a>。传闻/造谣类事件在事件档案中标注状态。</div>
 </section>''' % len(timeline)
     (DOCS / 'timeline.html').write_text(page_html('时间线', '时代少年团 2011—2026 年表速查', './', 'timeline', tl_body), encoding='utf-8')
 
     # ---- works.html ----
     tabs = [('albums', '专辑'), ('singles', '团体单曲'), ('solo', '成员作品'), ('concerts', '演唱会'), ('variety', '团综'), ('awards', '奖项'), ('endorsements', '代言'), ('magazines', '杂志')]
-    tabs_html = ''.join('<button class="tab%s" data-tab="%s">%s</button>' % (' active' if i == 0 else '', k, t) for i, (k, t) in enumerate(tabs))
+    tabs_html = ''.join('<button class="tab%s" data-tab="%s" type="button">%s</button>' % (' active' if i == 0 else '', k, t) for i, (k, t) in enumerate(tabs))
     panels = ''.join('<div class="panel" id="panel-%s" style="display:none"></div>' % k for k, _ in tabs)
     works_body = '''
 <section class="container page-section">
-<div class="block-head"><div><span class="kicker" style="background:#111;color:#ffd21f;padding:4px 10px;border-radius:999px;font-size:12px">WORKS</span><h2 style="font-size:30px;margin:10px 0 4px">作品与演出速查</h2><p style="margin:0;color:#5d6675">专辑曲目、团体单曲、个人作品、历次演唱会、团综、奖项、代言与杂志</p></div></div>
-<div class="filters"><input type="text" id="works-q" placeholder="在当前分类中筛选，如：乌托邦 / 2025 / 上海 / 单曲"></div>
+<div class="page-banner"><span class="kicker-pill">WORKS · 八大分类</span><h1>作品与演出速查</h1><p>专辑曲目、团体单曲、个人作品、历次演唱会、团综、奖项、代言与杂志</p></div>
+<div class="filters"><input type="text" id="works-q" placeholder="在当前分类中筛选，如：乌托邦 / 2026 / 上海 / 单曲 / 星光大赏"><span class="count" id="works-count"></span></div>
 <div class="tabs" id="works-tabs">%s</div>
-<div id="works-root">%s<div class="notice">正在加载作品数据…</div></div>
+<div class="notice" id="works-loading">正在加载作品数据…</div><div id="works-root">%s</div>
 <div class="callout" style="margin-top:18px"><b>完整版：</b>含曲目解读与嘉宾/花絮见 <a href="pages/doc-03.html">03_音乐作品全目录</a>、<a href="pages/doc-04.html">04_演唱会与舞台全记录</a>、<a href="pages/doc-05.html">05_综艺影视与纪录片全记录</a>、<a href="pages/doc-27.html">27_演唱会歌单</a>。</div>
 </section>''' % (tabs_html, panels)
-    # works page: hide notice after render via JS? simpler: JS sets root innerHTML of panels; notice inside root stays below? Move notice outside root. Fix: panels only in root, notice before.
-    works_body = works_body.replace('<div id="works-root">%s<div class="notice">正在加载作品数据…</div></div>' % panels, '<div class="notice" id="works-loading">正在加载作品数据…</div><div id="works-root">%s</div>' % panels)
     (DOCS / 'works.html').write_text(page_html('作品与演出', '时代少年团专辑、单曲、演唱会、综艺、奖项与代言速查', './', 'works', works_body), encoding='utf-8')
 
     # ---- events.html ----
     ev_body = '''
 <section class="container page-section">
-<div class="block-head"><div><span class="kicker" style="background:#111;color:#ffd21f;padding:4px 10px;border-radius:999px;font-size:12px">EVENTS</span><h2 style="font-size:30px;margin:10px 0 4px">争议与公共事件</h2><p style="margin:0;color:#5d6675">35+ 起公开事件：版权、私生、高考、集资、MV女主、安检、名创优品、重庆冲突、F1 等</p></div></div>
-<div class="filters"><input type="text" id="events-q" placeholder="搜索事件，如：安检 / 造谣 / F1 / 追尾"><select id="events-year"></select><select id="events-type"></select><span class="count" id="events-count"></span></div>
+<div class="page-banner"><span class="kicker-pill">EVENTS · 争议与公共事件</span><h1>争议与公共事件</h1><p>35+ 起公开事件：版权、私生、高考、集资、MV女主、安检、名创优品、重庆冲突、F1 等</p></div>
+<div class="filters"><input type="text" id="events-q" placeholder="搜索事件，如：安检 / 造谣 / F1 / 追尾"><select id="events-year" aria-label="年份"></select><select id="events-type" aria-label="类型"></select><span class="count" id="events-count"></span></div>
 <div class="grid cols-3" id="events-root"><div class="notice">正在加载事件数据…</div></div>
 <div class="callout" style="margin-top:18px"><b>重要：</b>“已否认/已辟谣/已道歉”等状态来自公开报道与官方声明；本页只是索引，详细经过、各方回应与来源见 <a href="pages/doc-07.html">07_争议与公共事件全档案</a>。请勿把谣言当事实传播。</div>
 </section>'''
@@ -590,17 +616,18 @@ def main():
     # ---- library.html ----
     lib_body = '''
 <section class="container page-section">
-<div class="block-head"><div><span class="kicker" style="background:#111;color:#ffd21f;padding:4px 10px;border-radius:999px;font-size:12px">LIBRARY</span><h2 style="font-size:30px;margin:10px 0 4px">资料库 · 全部文件</h2><p style="margin:0;color:#5d6675">从 00 总览到 27 歌单，以及七份成员档案；点击进入全文阅读</p></div></div>
+<div class="page-banner"><span class="kicker-pill">LIBRARY · 全部 34 份档案</span><h1>资料库 · 全部文件</h1><p>从 00 总览到 27 歌单，以及七份成员档案；点击进入全文阅读</p></div>
 <div class="filters"><input type="text" id="library-q" placeholder="筛选文件标题/简介，如：成员 / 争议 / FAQ / 英文"><span class="count" id="library-count"></span></div>
 <div id="library-root"><div class="notice">正在加载资料目录…</div></div>
-<div class="callout" style="margin-top:18px"><b>提示：</b>文件全文较长，建议使用浏览器 Ctrl+F 或首页搜索。原始文献汇编（13）体量最大，用于核对原文。</div>
+<div class="callout" style="margin-top:18px"><b>提示：</b>文件全文较长，建议使用浏览器 Ctrl+F 或首页搜索（按 <kbd>/</kbd> 快捷聚焦）。原始文献汇编（13）体量最大，用于核对原文。</div>
 </section>'''
     (DOCS / 'library.html').write_text(page_html('资料库', '时代少年团全球资料库全部文件目录', './', 'library', lib_body), encoding='utf-8')
 
     # ---- 404 ----
-    body404 = '''<section class="container" style="padding:80px 20px;text-align:center"><h1 style="font-size:64px;margin:0">404</h1><p style="color:#5d6675">这个页面不存在或已移动。</p><p><a class="btn" href="index.html">回到首页</a> <a class="btn ghost" href="timeline.html">看时间线</a> <a class="btn ghost" href="library.html">资料库目录</a></p></section>'''
-    p404 = ('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 · 时代少年团资料库</title><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="assets/style.css"></head><body>'
-            + nav_html('./', '') + body404 + footer_html('./') + '</body></html>')
+    body404 = '''<section class="container" style="padding:80px 20px;text-align:center"><h1 style="font-size:68px;margin:0;font-weight:900">404</h1><p style="color:var(--muted);margin:10px 0 22px">这个页面不存在或已移动。</p><p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn" href="index.html">回到首页</a> <a class="btn ghost" href="timeline.html">看时间线</a> <a class="btn ghost" href="library.html">资料库目录</a></p></section>'''
+    p404 = ('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 · 时代少年团资料库</title>'
+            + THEME_BOOT + '<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="assets/style.css"></head><body>'
+            + nav_html('./', '') + body404 + footer_html('./') + '<script src="assets/app.js"></script></body></html>')
     (DOCS / '404.html').write_text(p404, encoding='utf-8')
 
     # ---- pages cleanup: remove notice via JS? keep simple: app.js hides #works-loading after render ----

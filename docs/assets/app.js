@@ -6,6 +6,88 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
   const fmt = (n) => (n == null ? '' : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','));
 
+  /* ---------- 主题切换（浅色 / 暗夜舞台模式） ---------- */
+  const SUN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+  const MOON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    const btn = $('#theme-toggle');
+    if (btn) {
+      btn.innerHTML = t === 'dark' ? SUN_SVG : MOON_SVG;
+      btn.title = t === 'dark' ? '切换浅色模式' : '切换暗夜模式';
+      btn.setAttribute('aria-label', btn.title);
+    }
+  }
+  function initTheme() {
+    let saved = null;
+    try { saved = localStorage.getItem('tnt-theme'); } catch (e) {}
+    const initial = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    applyTheme(initial);
+    const btn = $('#theme-toggle');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        try { localStorage.setItem('tnt-theme', next); } catch (e) {}
+      });
+    }
+  }
+
+  /* ---------- 快捷键 / 聚焦搜索 ---------- */
+  function initShortcuts() {
+    document.addEventListener('keydown', e => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = (document.activeElement && document.activeElement.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+      const target = $('#hero-search-input') || $('#timeline-q') || $('#works-q') || $('#events-q') || $('#library-q') || $('.top-search input');
+      if (target) {
+        e.preventDefault();
+        target.focus();
+        target.select && target.select();
+      }
+    });
+  }
+
+  /* ---------- 长文档阅读进度条 + 侧栏 TOC 高亮 ---------- */
+  function initDocReader() {
+    const bar = $('#read-progress');
+    const article = $('.doc-main');
+    if (!article) return;
+    if (bar) {
+      const updateBar = () => {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+        bar.style.width = pct.toFixed(1) + '%';
+      };
+      window.addEventListener('scroll', updateBar, { passive: true });
+      updateBar();
+    }
+    const tocLinks = $$('.doc-side a[href^="#"]');
+    if (!tocLinks.length) return;
+    const heads = tocLinks.map(a => {
+      const id = a.getAttribute('href').slice(1);
+      return { a, el: document.getElementById(id) };
+    }).filter(x => x.el);
+    if (!heads.length) return;
+    let activeLink = null;
+    const onScroll = () => {
+      const y = window.scrollY + 120;
+      let cur = heads[0];
+      for (const h of heads) {
+        if (h.el.offsetTop <= y) cur = h;
+        else break;
+      }
+      if (cur && cur.a !== activeLink) {
+        if (activeLink) activeLink.classList.remove('toc-active');
+        cur.a.classList.add('toc-active');
+        activeLink = cur.a;
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
   async function fetchJSON(url) {
     const res = await fetch(url, { cache: 'no-cache' });
     if (!res.ok) throw new Error('加载失败：' + url + ' (' + res.status + ')');
@@ -38,7 +120,7 @@
   /* ---------- 全站：回到顶部 ---------- */
   const toTop = document.getElementById('to-top');
   if (toTop) {
-    window.addEventListener('scroll', () => { toTop.classList.toggle('show', window.scrollY > 600); }, { passive: true });
+    window.addEventListener('scroll', () => { toTop.classList.toggle('show', window.scrollY > 520); }, { passive: true });
     toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
 
@@ -64,7 +146,7 @@
     searchIndex.terms = terms;
     if (!terms.length) { box.classList.remove('open'); box.innerHTML = ''; return; }
     box.classList.add('open');
-    box.innerHTML = '<div class="sr-head"><span>正在搜索…</span></div>';
+    box.innerHTML = '<div class="sr-head"><span>正在检索 985 个资料段落…</span></div>';
     loadSearchIndex().then(data => {
       const hits = [];
       for (const r of data) {
@@ -80,9 +162,9 @@
       }
       hits.sort((a, b) => b.score - a.score);
       const top = hits.slice(0, 18);
-      let html = '<div class="sr-head"><span>找到 <b>' + fmt(hits.length) + '</b> 个相关段落' + (hits.length > top.length ? '（显示前 ' + top.length + ' 条）' : '') + '</span><button class="chipbtn" id="sr-close">收起</button></div>';
+      let html = '<div class="sr-head"><span>找到 <b>' + fmt(hits.length) + '</b> 个相关段落' + (hits.length > top.length ? '（显示前 ' + top.length + ' 条）' : '') + '</span><button class="chipbtn" id="sr-close" type="button">收起</button></div>';
       if (!top.length) {
-        html += '<div style="padding:18px 16px;color:#5d6675">没有找到「' + esc(q) + '」。试试：演唱会、安检、F1、高考、马嘉祺、乌托邦、加冠……</div>';
+        html += '<div style="padding:18px 16px;color:var(--muted)">没有找到「' + esc(q) + '」。试试：演唱会、安检、F1、高考、马嘉祺、乌托邦、加冠、我们生活在南京……</div>';
       } else {
         top.forEach(({ r }) => {
           html += '<a class="sr-item" href="pages/' + r.d + '.html#' + r.i + '">' +
@@ -100,7 +182,10 @@
     heroInput.addEventListener('input', () => { loadSearchIndex(); run(); });
     heroInput.addEventListener('focus', () => { loadSearchIndex(); if (heroInput.value.trim()) runGlobalSearch(heroInput.value); });
     $('#hero-search-btn') && $('#hero-search-btn').addEventListener('click', () => { loadSearchIndex(); runGlobalSearch(heroInput.value); });
-    heroInput.addEventListener('keydown', e => { if (e.key === 'Enter') { loadSearchIndex(); runGlobalSearch(heroInput.value); } });
+    heroInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter') { loadSearchIndex(); runGlobalSearch(heroInput.value); }
+      if (e.key === 'Escape') { const b = $('#search-results'); b && b.classList.remove('open'); }
+    });
     const params = new URLSearchParams(location.search);
     if (params.get('q')) { heroInput.value = params.get('q'); loadSearchIndex().then(() => runGlobalSearch(heroInput.value)); }
   }
@@ -110,11 +195,13 @@
   function memberModal(m) {
     const modal = $('#member-modal');
     if (!modal) return;
-    modal.querySelector('.modal-head').innerHTML =
+    const head = modal.querySelector('.modal-head');
+    head.style.setProperty('--mc', m.color || '#ffd21f');
+    head.innerHTML =
       '<div class="avatar" style="--c:' + m.color + '">' + esc(m.name.slice(0, 1)) + '</div>' +
       '<div><h3>' + esc(m.name) + ' <span style="font-weight:400;font-size:14px;color:#cfd5e2">' + esc(m.en) + '</span></h3>' +
       '<div class="sub">' + esc(m.birth) + ' · ' + esc(m.birthplace) + ' · ' + esc(m.role) + '</div></div>' +
-      '<button class="modal-close" aria-label="关闭">×</button>';
+      '<button class="modal-close" type="button" aria-label="关闭">×</button>';
     const rows = [
       ['队内角色', m.role], ['粉丝名 / 应援色', m.fan_name + ' / ' + m.color_name],
       ['身高（公开）', m.height], ['院校 / 学历', m.education],
@@ -122,9 +209,9 @@
     ];
     modal.querySelector('.modal-body').innerHTML =
       '<div class="kv">' + rows.map(r => '<div><b>' + esc(r[0]) + '</b>' + esc(r[1]) + '</div>').join('') + '</div>' +
-      '<h4>一句话定位</h4><p style="margin:4px 0;font-size:14.5px">' + esc(m.bio) + '</p>' +
+      '<h4>一句话定位</h4><p style="margin:4px 0;font-size:14.5px;color:var(--ink-2)">' + esc(m.bio) + '</p>' +
       '<h4>关键节点</h4><ul>' + (m.highlights || []).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
-      '<h4>观演/作品提示</h4><p style="margin:4px 0;font-size:14px;color:#4b5363">' + esc(m.tip || '') + '</p>' +
+      '<h4>观演 / 视觉锚点提示</h4><p style="margin:4px 0;font-size:14px;color:var(--muted)">' + esc(m.tip || '') + '</p>' +
       '<div class="modal-actions">' +
         '<a class="btn" href="pages/' + m.doc + '.html">打开完整档案 →</a>' +
         '<a class="btn ghost" href="timeline.html?actor=' + encodeURIComponent(m.name) + '">看 TA 的时间线</a>' +
@@ -162,7 +249,13 @@
   }
 
   /* ---------- 年表页 ---------- */
-  const CAT_LABEL = { all: '全部', '团体': '团体', '成员': '成员', '作品': '作品', '演出': '演出', '奖项': '奖项', '商务': '商务', '事件': '事件', '前史': '前史' };
+  const CAT_LABEL = { all: '全部类别', '团体': '团体', '成员': '成员', '作品': '作品', '演出': '演出', '奖项': '奖项', '商务': '商务', '事件': '事件', '前史': '前史' };
+  function tlCatClass(cat) {
+    if (cat === '事件') return 'cat-event';
+    if (cat === '作品') return 'cat-work';
+    if (cat === '奖项') return 'cat-award';
+    return '';
+  }
   async function initTimeline() {
     const root = $('#timeline-root');
     if (!root) return;
@@ -173,7 +266,7 @@
       const years = Array.from(new Set(data.map(x => (x.date || '').slice(0, 4)))).filter(Boolean).sort();
       const actors = Array.from(new Set(data.flatMap(x => (x.actors || '').split(/[\/、,，]/).map(s => s.trim()).filter(Boolean)))).sort();
       const yj = $('#year-jump'), catBox = $('#cat-filters'), actorSel = $('#actor-select'), qInput = $('#timeline-q'), countEl = $('#timeline-count');
-      yj.innerHTML = '<button class="chipbtn' + (state.year === 'all' ? ' active' : '') + '" data-year="all">全部</button>' + years.map(y => '<button class="chipbtn' + (state.year === y ? ' active' : '') + '" data-year="' + y + '">' + y + '</button>').join('');
+      yj.innerHTML = '<button class="chipbtn' + (state.year === 'all' ? ' active' : '') + '" data-year="all" type="button">全部</button>' + years.map(y => '<button class="chipbtn' + (state.year === y ? ' active' : '') + '" data-year="' + y + '" type="button">' + y + '</button>').join('');
       catBox.innerHTML = Object.keys(CAT_LABEL).map(k => '<option value="' + k + '">' + CAT_LABEL[k] + '</option>').join('');
       actorSel.innerHTML = '<option value="all">全部人物</option>' + actors.map(a => '<option value="' + esc(a) + '">' + esc(a) + '</option>').join('');
       if (state.actor !== 'all') { actorSel.value = state.actor; }
@@ -191,8 +284,12 @@
         let lastYear = '';
         list.forEach(x => {
           const y = (x.date || '').slice(0, 4);
-          if (y && y !== lastYear) { /* handled by CSS gap */ lastYear = y; }
-          html += '<div class="tl-item"><div class="tl-date">' + esc(x.date) + ' <span class="chip ' + (x.cat === '事件' ? 'red' : x.cat === '演出' ? 'yellow' : x.cat === '作品' ? 'blue' : '') + '">' + esc(x.cat || '团体') + '</span></div>' +
+          if (y && y !== lastYear) {
+            html += '<div class="tl-year-sep"><span class="tl-year-pill">' + esc(y) + '</span><span class="tl-year-line"></span></div>';
+            lastYear = y;
+          }
+          const chipCls = x.cat === '事件' ? 'red' : x.cat === '演出' ? 'yellow' : x.cat === '作品' ? 'blue' : x.cat === '奖项' ? 'green' : '';
+          html += '<div class="tl-item ' + tlCatClass(x.cat) + '"><div class="tl-date">' + esc(x.date) + ' <span class="chip ' + chipCls + '">' + esc(x.cat || '团体') + '</span></div>' +
             '<div class="tl-body"><div class="ev">' + esc(x.event) + '</div>' + (x.actors ? '<div class="actors">' + esc(x.actors) + '</div>' : '') + '</div></div>';
         });
         html += '</div>';
@@ -235,14 +332,15 @@
           return true;
         }).slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''));
         countEl.textContent = '共 ' + fmt(list.length) + ' 起（总收录 ' + fmt(data.length) + ' 起）';
-        root.innerHTML = list.map(x =>
-          '<article class="card event-card">' +
-          '<div class="ev-head"><span class="ev-date">' + esc(x.date) + '</span><span class="chip">' + esc(x.type || '事件') + '</span><span class="status ' + statusClass(x.status) + '">' + esc(x.status || '记录') + '</span></div>' +
-          '<h3>' + esc(x.event) + '</h3>' +
-          (x.notes ? '<p>' + esc(x.notes) + '</p>' : '') +
-          '<a class="meta" href="pages/doc-07.html">查看完整档案 →</a>' +
-          '</article>'
-        ).join('') || '<div class="notice">没有匹配的事件。</div>';
+        root.innerHTML = list.map(x => {
+          const sc = statusClass(x.status);
+          return '<article class="card event-card' + (sc ? ' st-' + sc : '') + '">' +
+            '<div class="ev-head"><span class="ev-date">' + esc(x.date) + '</span><span class="chip">' + esc(x.type || '事件') + '</span><span class="status ' + sc + '">' + esc(x.status || '记录') + '</span></div>' +
+            '<h3>' + esc(x.event) + '</h3>' +
+            (x.notes ? '<p>' + esc(x.notes) + '</p>' : '') +
+            '<a class="meta" href="pages/doc-07.html">查看完整档案 →</a>' +
+            '</article>';
+        }).join('') || '<div class="notice">没有匹配的事件。</div>';
       }
       qInput && qInput.addEventListener('input', debounce(() => { state.q = qInput.value; render(); }, 120));
       yearSel.addEventListener('change', () => { state.year = yearSel.value; render(); });
@@ -264,6 +362,18 @@
       const tabs = $$('.tab');
       const panels = {};
       const qInput = $('#works-q');
+      const countEl = $('#works-count');
+      const counts = {
+        albums: w.albums.length, singles: w.singles.length, solo: w.solo.length,
+        concerts: w.concerts.length, variety: w.variety.length, awards: w.awards.length,
+        endorsements: w.endorsements.length, magazines: w.magazines.length
+      };
+      tabs.forEach(t => {
+        const k = t.dataset.tab;
+        if (counts[k] != null && !t.querySelector('.tab-cnt')) {
+          t.insertAdjacentHTML('beforeend', ' <span class="tab-cnt">' + counts[k] + '</span>');
+        }
+      });
       const renderers = {
         albums: () => tableHTML(['类型', '专辑', '发行', '曲目/备注'], w.albums.map(a => [esc(a.type), '<b>' + esc(a.title) + '</b>', esc(a.date), esc(a.notes)])),
         singles: () => tableHTML(['日期', '名称', '类型', '备注'], w.singles.map(s => [esc(s.date), '<b>' + esc(s.title) + '</b>', esc(s.type), esc(s.notes)])),
@@ -276,27 +386,31 @@
       };
       Object.keys(renderers).forEach(k => { const p = document.getElementById('panel-' + k); if (p) { p.innerHTML = renderers[k](); panels[k] = p; } });
       const ld = document.getElementById('works-loading'); if (ld) ld.style.display = 'none';
+      function applyFilter() {
+        const q = (qInput && qInput.value || '').trim().toLowerCase();
+        const active = tabs.find(t => t.classList.contains('active'));
+        if (!active) return;
+        const k = active.dataset.tab;
+        const terms = q.split(/\s+/).filter(Boolean);
+        let shown = 0, total = 0;
+        $$('tbody tr', panels[k]).forEach(tr => {
+          total++;
+          const ok = !terms.length || terms.every(t => tr.textContent.toLowerCase().includes(t));
+          tr.style.display = ok ? '' : 'none';
+          if (ok) shown++;
+        });
+        if (countEl) countEl.textContent = '当前显示 ' + fmt(shown) + ' / ' + fmt(total) + ' 条';
+      }
       function show(k) {
         tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === k));
         Object.keys(panels).forEach(x => { panels[x].style.display = x === k ? '' : 'none'; });
+        applyFilter();
       }
-      tabs.forEach(t => t.addEventListener('click', () => { show(t.dataset.tab); applyFilter(); }));
+      tabs.forEach(t => t.addEventListener('click', () => show(t.dataset.tab)));
+      qInput && qInput.addEventListener('input', debounce(applyFilter, 100));
       const wantTab = new URLSearchParams(location.search).get('tab');
       if (wantTab && panels[wantTab]) show(wantTab);
-      function applyFilter() {
-        const q = (qInput && qInput.value || '').trim().toLowerCase();
-        Object.keys(panels).forEach(k => {
-          const active = tabs.find(t => t.classList.contains('active'));
-          if (!active || active.dataset.tab !== k) return;
-          const terms = q.split(/\s+/).filter(Boolean);
-          $$('tbody tr', panels[k]).forEach(tr => {
-            const hay = tr.textContent.toLowerCase();
-            tr.style.display = (!terms.length || terms.every(t => hay.includes(t))) ? '' : 'none';
-          });
-        });
-      }
-      qInput && qInput.addEventListener('input', debounce(applyFilter, 100));
-      if (tabs.length) show(tabs[0].dataset.tab);
+      else if (tabs.length) show(tabs[0].dataset.tab);
     } catch (e) { root.innerHTML = '<div class="notice">' + esc(e.message) + '</div>'; }
   }
 
@@ -317,7 +431,7 @@
           const list = groups[g].filter(d => !terms.length || terms.every(t => (d.num + ' ' + d.title + ' ' + d.desc + ' ' + g).toLowerCase().includes(t)));
           if (!list.length) return;
           shown += list.length;
-          html += '<h2 style="font-size:18px;margin:22px 0 10px">' + esc(g) + '</h2><div class="bookshelf">';
+          html += '<h2 class="lib-group-title">' + esc(g) + ' <span class="cnt">' + list.length + '</span></h2><div class="bookshelf">';
           list.forEach(d => {
             html += '<a class="book" href="pages/' + d.slug + '.html"><div class="num">' + esc(d.num) + '</div><div><h3>' + esc(d.title) + '</h3><p>' + esc(d.desc) + '</p><div class="meta">' + fmt(d.chars) + ' 字符 · ' + fmt(d.cjk) + ' 汉字</div></div></a>';
           });
@@ -332,6 +446,9 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    initTheme();
+    initShortcuts();
+    initDocReader();
     centerActiveNav();
     initMembers();
     initTimeline();

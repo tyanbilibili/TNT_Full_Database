@@ -1,6 +1,6 @@
 # Teens in Times (TNT / 时代少年团) — English Overview & Reference
 
-> Research cutoff: **20 December 2026**. Compiled from publicly available Chinese sources (Baidu Baike mobile, Wikipedia, QQ Music/Apple Music catalogues, government notices and media reports). This English file is a companion to the much larger Chinese library (`00`–`16`).
+> Research cutoff: **31 December 2026**. Compiled from publicly available Chinese sources (Baidu Baike mobile, Wikipedia, QQ Music/Apple Music catalogues, government notices and media reports). This English file is a companion to the much larger Chinese library (`00`–`27`).
 
 ---
 
@@ -24,9 +24,9 @@
 
 | Member | Born | Birthplace | Height (public) | Education | Role (common description) | Fan name | Colour |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 马嘉祺 Ma Jiaqi | 2002-12-12 | Zhengzhou, Henan | ~179 cm | Central Academy of Drama, 2022 class (acting) | Leader, centre, main vocal | 小气球 | 月白星紫 |
+| 马嘉祺 Ma Jiaqi | 2002-12-12 | Zhengzhou, Henan | ~179 cm | Central Academy of Drama, 2022 class (acting; graduated 2026) | Leader, centre, main vocal | 小气球 | 月白星紫 |
 | 丁程鑫 Ding Chengxin | 2002-02-24 | Anyue, Ziyang, Sichuan (raised in Chongqing) | ~180 cm | Beijing Film Academy, 2021 experimental acting class (graduated 2025) | Main dancer, visual | 比邻星 | Gold |
-| 宋亚轩 Song Yaxuan | 2004-03-04 | Boxing, Binzhou, Shandong | 183 cm | Central Academy of Drama, 2022 class (acting) | Main vocal | 小海螺 | 浅空天胧 |
+| 宋亚轩 Song Yaxuan | 2004-03-04 | Boxing, Binzhou, Shandong | 183 cm | Central Academy of Drama, 2022 class (acting; graduated 2026) | Main vocal | 小海螺 | 浅空天胧 |
 | 刘耀文 Liu Yaowen | 2005-09-23 | Chongqing | ~183 cm | Beijing Film Academy (international class, per public sources) | Rap, dance, visual; youngest | 满月 | Silver-white |
 | 张真源 Zhang Zhenyuan | 2003-04-16 | Chongqing | ~180–181 cm | Central Academy of Drama, 2021 class (musical theatre; graduated 2025) | Main vocal | 真知棒 | 水玉暖炽 |
 | 严浩翔 Yan Haoxiang | 2004-08-16 | Guangzhou, Guangdong (ancestral home Chongqing) | 180 cm | Beijing Film Academy, 2022 experimental acting class (graduated 2026) | Rap, songwriting | 盐汽水 | Coral red |
@@ -38,7 +38,7 @@
 
 ## 2. Formation: from TF Family to TNT
 
-- **2009**: Time Fengjun is founded; its trainee system "TF Family" later produces **TFBOYS** (Wang Junkai, Wang Yuan, Yize Qianxi), who debut in 2013 and become the "senior group" (师兄团) of TNT.
+- **2009**: Time Fengjun is founded; its trainee system "TF Family" later produces **TFBOYS** (Wang Junkai, Wang Yuan, Yi Yangqianxi), who debut in 2013 and become the "senior group" (师兄团) of TNT.
 - **2013–2016**: Second-generation trainees are introduced through self-produced shows such as *TF Teens Go!*, *Friday Trainee*, *Second Life*, and web dramas such as *Nian Nian* and *Our Youth*. Ding Chengxin (2013) is the first of the seven to appear on screen; Zhang Zhenyuan, He Junlin, Yan Haoxiang, Ma Jiaqi, Song Yaxuan and Liu Yaowen join across 2015–2017.
 - **2017**: Yan Haoxiang leaves TF Family for Yi'an Music Society (原际画) under the stage name **Zhan Yiwen (展逸文)**; he later returns.
 - **7 October 2018**: **Typhoon Teens (TYT)** debuts with Ding Chengxin (leader), Ma Jiaqi, Song Yaxuan, Liu Yaowen and Yao Jingyuan. They appear at the 2019 CCTV Spring Festival Gala (Shenzhen sub-venue) and release *Wake Up*, *Wolf Boy*, *Dream Add Up*, *To Youth* and *Hot Blood Wish*.
@@ -69,8 +69,8 @@
 - 2026: 宇宙爆闪天团, 摆脱地心引力, 刺, 我只要我开心, 我们总是喜欢在夏天讨论永远, 加冠 (full album), 宿命之外
 
 ### Solo works (selected)
-- **Ma Jiaqi**: 偷 (2022), EP 所以开始既定重启的星期一 (2023), 蜉蝣 (2024), 写你 (2025), 奇迹航线 (2025), 唯我论者的独白 (2026), 不退！ (2026), EP 心室 (2026), 致年少的自己 (2026).
-- **Ding Chengxin**: 一起跳舞吧 (2023), Monster (2024), 新伤 (2025).
+- **Ma Jiaqi**: 偷 (2022), EP 所以开始既定重启的星期一 (2023), 蜉蝣 (2024), 写你 (2025), 奇迹航线 (2025), 唯我论者的独白 (2026), 不退！ (2026), EP 心室 (2026), 致年少的自己 (2026), One Last Run (2026, *We Live in Nanjing* theme song).
+- **Ding Chengxin**: 一起跳舞吧 (2023), Monster (2024), 新伤 (2025), 人质宝贝 & 99% (2026, pre-release singles for debut EP *Code: 329 / 代号：329*).
 - **Song Yaxuan**: 5:23PM (2023), 失恋循环 (2024), 体贴 (2024), spr. (2025), 无趣生活指南 (2026), 伤不起 (2026), 一半一半 (2026).
 - **Liu Yaowen**: Got You (2021), Falling You (2022), 不冬眠 (2022), 耀眼的你 (2023), FEEL ME (2023), Blue (2023), Kill Night 耀 (2025), UP IT (2026).
 - **Zhang Zhenyuan**: 光影 (2018), 心桥 (2020), 瑜 (Yú) (2022), 爱在终局之前 (2023), 蝴蝶 (2023), 认输 (with Yan, 2023), 出渊 (2024), 镜花水月 (2024), Someone Like You (2026), 无名氏 (2026).
@@ -109,7 +109,7 @@
 - **Self-produced variety**: *Typhoon Project* (2019), *Typhoon Summer Camp* (2019), *BOOM! TV* (2019), *Youth Dream Tour* (2020), *Our New Home* (2020), *Youth ON FIRE* S1/S2 (2020–2021), *Fortune TV* (2021), *Era Summer Camp* S1/S2 (2022–2023), *Era Has Winter* (2024), *Era Ding Gua Gua* (2024–2025), *Must Go / 非去不可* (2025).
 - **Documentaries**: *Teens under the Halo* (2019–2020), *Teens in the Halo* (2021–2023), *Glorious Years*, New Year concert behind-the-scenes.
 - **Key external shows**: *Ace vs Ace* (Song Yaxuan, S6–S10), *Actor Please Take Your Place S2* (Ding Chengxin), *I Am an Actor S3* (Ma Jiaqi), *Our Song* S4/S5 (Ma Jiaqi), *Singing Through the Ages: Treasure Island / Home* (Ma Jiaqi / Song Yaxuan), *Go Fighting!* S9/S10 (Yan Haoxiang), *The Rap of China 2025 / 新说唱2025* (Yan Haoxiang as producer), *Singer 2025 / 歌手2025* (Ma Jiaqi), *Keep Running* (Zhang Zhenyuan, S9–S13), *Offer* S5/S7/S8 (He Junlin), *This Is My Island* (2024), *Battle of the Champions* S3/S4, *Hello Saturday*.
-- **Films**: Liu Yaowen — *Article 20* (2024, Han Yuchen; 37th Hundred Flowers Best Newcomer nomination), *Blades of the Guardians: Wind Rises in the Desert* and *Silent Awakening* (both 2026 Spring Festival; 38th Hundred Flowers Best Newcomer nomination); Ding Chengxin — *The End of the Sea Is the Grassland* (2022), *A Writer's Odyssey II* (2025, "Walker"); Ma Jiaqi — *We Live in Nanjing* (TV, 2025); Yan Haoxiang — *Bionic Traces* (2026).
+- **Films & TV**: Liu Yaowen — *Article 20* (2024, Han Yuchen; 37th Hundred Flowers Best Newcomer nomination), *Blades of the Guardians: Wind Rises in the Desert* and *Silent Awakening* (both 2026 Spring Festival; 38th Hundred Flowers Best Newcomer nomination); Ding Chengxin — *The End of the Sea Is the Grassland* (2022), *A Writer's Odyssey II* (2025, "Walker"); Ma Jiaqi — *We Live in Nanjing* (TV, premiered 31 Dec 2026 on Youku and simultaneously on Netflix & Viki); Yan Haoxiang — *Bionic Traces* (micro-drama, Oct 2026).
 - **Theatre**: Zhang Zhenyuan — *The Iron Torrent Moves East* (2022, National Theatre of China; nominated for Best Newcomer at the 6th Chinese Drama Awards), musical *Family* (2023); Ma Jiaqi — *War and Peace* musical (2024, Pierre), *Wan Shui Chao Dong* (2022); Song Yaxuan — *Wan Shui Chao Dong* (2022).
 
 ---
@@ -141,7 +141,7 @@
 23. **Jul 2026 — company material misused the "Jiahao" slur** (previously used against He Junlin); fan protest.
 24. **Aug 3, 2026 — anti-Ding Chengxin placard at Shanghai concert**; on Aug 5 the company revoked the user's membership benefits and permanently banned them from premium ticket purchases.
 25. **Aug 15–20, 2026 — Chongqing Changjiang International conflict**: male streamers/online users gathered outside TF Entertainment HQ, shouted "Jiahao", harassed young trainees (11–14) and female fans, poured water, kicked, tore/burned posters; fans fought back; police mediated, gave legal education to several people, patrolled the area; company suspended offline trainee training at the building on Aug 18; Nan'an police issued a statement on Aug 20. Triggered nationwide debate on fandom, gender conflict, minors and platform livestreaming.
-26. **Aug 21–26, 2026 — Formula 1 logo dispute**: the racing-themed "TNT" logo for the 2026 Guangzhou leg closely resembled F1's 2017 logo; fans had warned the company in early July; F1 referred the report to its global brand-protection legal team; the company blurred the logo in official videos; viral "RMB 1.55 billion damages" claim debunked (statutory cap RMB 5 million absent proof). No final ruling as of 20 Dec 2026.
+26. **Aug 21–26, 2026 — Formula 1 logo dispute**: the racing-themed "TNT" logo for the 2026 Guangzhou leg closely resembled F1's 2017 logo; fans had warned the company in early July; F1 referred the report to its global brand-protection legal team; the company blurred the logo in official videos; viral "RMB 1.55 billion damages" claim debunked (statutory cap RMB 5 million absent proof). No final ruling as of 31 Dec 2026.
 27. **Nov 28, 2026 — Zhang Zhenyuan dating rumour (with Zhang Yuzi)**: denied by Zhang's side and Light Entertainment ("merely ordinary classmates").
 
 ---
@@ -151,7 +151,7 @@
 - TNT is the flagship second-generation group of China's most prominent "raising-system" (养成系) idol company. It relies on long-term self-produced content, paid fan-club memberships (高会), album/merchandise sales, fan voting/ranking (番位), and stadium tours.
 - Fandom is split into solo-fan (唯粉), shipper (CP粉) and group-fan (团粉) factions; concert "light-board wars" (灯牌) and ranking competition have repeatedly clashed with official rules and public order.
 - 2025–2026 saw TNT become a central case in debates about: minor-age fandom, invasive security checks, AI-generated sexual harassment and doxxing, livestream-driven harassment, copyright/trademark compliance in concert visuals, and "traffic vs. professionalism" in music variety shows.
-- Despite controversies, the group's commercial standing remains high: consecutive years of top-tier endorsements (MINISO, Milan/Weilong, Oreo, Huawei nova, Baidu Netdisk, etc.), stadium tours in multiple cities with 180,000–200,000 attendees, and major platform awards (TMEA 2026 Most Influential Chinese Group, Best Physical Album for *叁重楼*).
+- Despite controversies, the group's commercial standing remains high: consecutive years of top-tier endorsements (MINISO, Weilong, Oreo, Huawei nova, Baidu Netdisk, etc.), stadium tours in multiple cities with 180,000–200,000 attendees, and major platform awards (TMEA 2026 Most Influential Chinese Group, Best Physical Album for *叁重楼*).
 
 ---
 
@@ -162,4 +162,4 @@
 - Media: Jiemian, Yicai, Southern Metropolis Daily, Beijing News, The Paper, Jiefang Daily, Lianhe Zaobao, Global Times, FashionNetwork, 8world, etc.
 - Full URLs are in `12_资料来源与引用索引.md` and `16_媒体专访与报道索引.md`.
 
-> Note: This English overview is a summary; for the exhaustive Chinese chronology, member profiles, song catalogue, event archive and source compendium, see files `00`–`16` in this folder.
+> Note: This English overview is a summary; for the exhaustive Chinese chronology, member profiles, song catalogue, event archive and source compendium, see files `00`–`27` in this folder.
